@@ -1,28 +1,43 @@
-# FlightTracker
+# FlightTracker ✈️
 
-A mobile-first flight search application that helps you find the best flights between cities.
+A modern, mobile-first flight search app built with Flutter. Find the best flight deals, save your favorites, and book with ease.
 
 ## Features
 
-- 🔍 **Smart City Search** - Search for any city worldwide with API fallback
-- ✈️ **Multi-Airport Search** - Automatically finds nearby airports for better deals
-- 💰 **Price Comparison** - Compare flights sorted by price, duration, or distance
-- 📱 **Mobile-First Design** - Beautiful dark theme UI optimized for mobile
-- 🔖 **Save Flights** - Save flights to compare and book later
-- 👤 **User Accounts** - Create an account to sync saved flights across devices
-- 🔗 **Easy Booking** - Quick links to Google Flights, Skyscanner, and Kayak
+### 🔍 Smart Flight Search
+- Search flights between any cities worldwide
+- Flexible date selection with calendar picker
+- Support for round-trip and one-way flights
+- Multiple passenger support
 
-## Tech Stack
+### 💾 Save & Organize Flights
+- Save flights to compare later
+- **Sort saved flights** by price, duration, origin, destination, or date saved
+- **Filter by country** to quickly find flights to specific destinations
+- Sync across devices when signed in
 
-- **Frontend**: Flutter (Dart)
-- **Backend**: Node.js / Express
-- **Database**: SQLite
-- **Flight Data**: Amadeus API
+### 🎫 Easy Booking
+- Direct booking links to Google Flights, Skyscanner, and Kayak
+- Deep links open exact flight details on booking sites
+- View detailed flight information including stops, duration, and airlines
+
+### 👤 User Accounts
+- Create an account to sync saved flights across devices
+- Secure authentication
+- Recent searches saved automatically
+
+### 🔄 Auto Updates
+- Get notified when new versions are available
+- One-tap update from the app
 
 ## Screenshots
 
 *Coming soon*
 
-## License
+## Download
 
-This project is proprietary and closed source. All rights reserved.
+Get the latest release from the [Releases page](https://github.com/veroxsity/FlightTracker/releases).
+
+Available for:
+- 📱 Android (APK)
+- 🖥️ Windows (ZIP)
